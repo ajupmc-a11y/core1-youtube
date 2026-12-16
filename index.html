@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>core1-youtube</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111);--ink:light-dark(#111,#eee);--mut:light-dark(#555,#aaa);--line:light-dark(#ddd,#333)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Georgia,"Times New Roman",serif;overflow-x:clip}
+main{max-width:680px;margin:0 auto;padding:48px 20px 80px}
+h1{font-size:40px;line-height:1.05;margin:0 0 8px}
+h2{font-size:22px;margin:40px 0 8px;padding-top:24px;border-top:1px solid var(--line)}
+p,li{margin:0 0 12px}
+.mut{color:var(--mut);font-size:15px}
+nav{display:flex;flex-wrap:wrap;gap:16px;margin:24px 0 0;font-size:15px}
+a{color:inherit}
+.en{color:var(--mut);font-style:italic}
+</style>
+</head>
+<body>
+<main>
+<h1>core1-youtube</h1>
+<p class="mut">Ferramenta privada de publicação · Private publishing tool · Última atualização: 16 de dezembro de 2026</p>
+<nav><a href="#sobre">Sobre</a><a href="#privacidade">Privacidade</a><a href="#termos">Termos</a><a href="#contacto">Contacto</a></nav>
+
+<h2 id="sobre">O que é</h2>
+<p>O core1-youtube é uma ferramenta de uso pessoal que publica e agenda vídeos no canal de YouTube do próprio autor, <strong>The Tagus Chronicles</strong>, através da YouTube Data API. Não é um serviço público: não aceita contas de outras pessoas nem tem utilizadores externos.</p>
+<p class="en">core1-youtube is a personal tool that uploads and schedules videos to its author's own YouTube channel, The Tagus Chronicles, through the YouTube Data API. It is not a public service and has no external users.</p>
+
+<h2 id="privacidade">Política de privacidade</h2>
+<ul>
+<li><strong>Dados a que acede:</strong> só ao canal de YouTube do autor, com a permissão <code>youtube.force-ssl</code>, para carregar vídeos, legendas e definir a data de publicação.</li>
+<li><strong>Dados de terceiros:</strong> nenhuns. A ferramenta não lê, recolhe nem guarda dados de outras pessoas ou de espectadores.</li>
+<li><strong>Onde ficam as credenciais:</strong> o token de acesso fica guardado num cofre cifrado no computador do autor e não é partilhado.</li>
+<li><strong>Partilha e venda:</strong> nenhum dado é partilhado, vendido ou usado para publicidade.</li>
+<li><strong>Revogar o acesso:</strong> a qualquer momento em <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+</ul>
+<p class="en">The tool only accesses its author's own YouTube channel (scope youtube.force-ssl) to upload videos and captions and set publish dates. It collects no third-party or viewer data. The access token is kept in an encrypted vault on the author's computer and is never shared or sold. Access can be revoked at myaccount.google.com/permissions.</p>
+<p class="mut">O uso de informação recebida das APIs Google segue a <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, incluindo os requisitos de uso limitado.</p>
+
+<h2 id="termos">Termos de utilização</h2>
+<p>A ferramenta destina-se exclusivamente ao autor e ao seu canal. É fornecida tal como está, sem garantias. O uso da YouTube Data API está sujeito aos <a href="https://www.youtube.com/t/terms">Termos de Serviço do YouTube</a>.</p>
+<p class="en">This tool is for its author's exclusive use on the author's own channel and is provided as is, without warranty. Use of the YouTube Data API is subject to the YouTube Terms of Service.</p>
+
+<h2 id="contacto">Contacto</h2>
+<p>Pedro Coelho · aju.pmc@gmail.com</p>
+</main>
+</body>
+</html>
